@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 84,525 · **Forks**: 3,449 · **Open issues**: 3,253 · **Contributors**: 329
+- **Stars**: 84,632 · **Forks**: 3,467 · **Open issues**: 3,253 · **Contributors**: 329
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 2 | 0 | 9 | 10 | 0 |
-| last60d | 2026-09-29 | 2 | 8 | 0 | 19 | 12 | 0 |
-| 90d | 2026-08-30 | 3 | 16 | 0 | 28 | 17 | 0 |
-| last180d | 2026-06-01 | 7 | 41 | 0 | 60 | 34 | 0 |
-| 360d | 2025-12-03 | 13 | 82 | 5 | 121 | 58 | 0 |
-| last720d | 2024-12-08 | 33 | 175 | 12 | 340 | 99 | 790 |
+| 30d | 2026-10-30 | 1 | 2 | 0 | 9 | 10 | 12 |
+| last60d | 2026-09-30 | 2 | 8 | 0 | 19 | 12 | 31 |
+| 90d | 2026-08-31 | 3 | 16 | 0 | 28 | 17 | 44 |
+| last180d | 2026-06-02 | 7 | 41 | 0 | 60 | 34 | 129 |
+| 360d | 2025-12-04 | 13 | 81 | 5 | 120 | 58 | 329 |
+| last720d | 2024-12-09 | 33 | 173 | 12 | 339 | 99 | 789 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:25:41Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:31:50Z._

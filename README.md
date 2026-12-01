@@ -14,11 +14,11 @@ x install fzf
 
 ## Code insight
 
-Total: **40,872** lines of code across **110** files in the top 5 languages.
+Total: **40,935** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,082 | 2,662 | 2,670 | 91 |
+| Go | 29,145 | 2,663 | 2,681 | 91 |
 | Ruby | 7,452 | 468 | 866 | 11 |
 | Bash | 1,495 | 149 | 153 | 5 |
 | VimScript | 1,235 | 49 | 47 | 1 |
@@ -30,7 +30,7 @@ Overall score: **6.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 2/26 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 2/25 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.75.0` (2026-11-07)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-01
 - **Assets in release**: 28
 
 ## Popularity
 
-- **Stars**: 84,661 · **Forks**: 3,463 · **Open issues**: 3,254 · **Contributors**: 329
+- **Stars**: 84,698 · **Forks**: 3,468 · **Open issues**: 3,254 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 707 · **Open PRs**: 60 · **Closed issues**: 2972 · **Open issues**: 282 · **Commits**: 3779
+- **Releases**: 87 · **Merged PRs**: 707 · **Open PRs**: 61 · **Closed issues**: 2974 · **Open issues**: 280 · **Commits**: 3780
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 2 | 0 | 9 | 11 | 12 |
-| last60d | 2026-10-01 | 2 | 8 | 0 | 19 | 13 | 31 |
-| 90d | 2026-09-01 | 3 | 16 | 0 | 27 | 18 | 44 |
-| last180d | 2026-06-03 | 7 | 41 | 0 | 60 | 34 | 129 |
-| 360d | 2025-12-05 | 13 | 81 | 5 | 120 | 57 | 329 |
-| last720d | 2024-12-10 | 33 | 173 | 12 | 339 | 100 | 787 |
+| 30d | 2026-11-01 | 1 | 2 | 1 | 10 | 9 | 13 |
+| last60d | 2026-10-02 | 2 | 8 | 1 | 21 | 11 | 32 |
+| 90d | 2026-09-02 | 3 | 16 | 1 | 28 | 16 | 45 |
+| last180d | 2026-06-04 | 7 | 41 | 1 | 62 | 32 | 130 |
+| 360d | 2025-12-06 | 13 | 81 | 6 | 121 | 54 | 330 |
+| last720d | 2024-12-11 | 33 | 173 | 13 | 339 | 98 | 788 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:47:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:53:30Z._

@@ -14,13 +14,13 @@ x install fzf
 
 ## Code insight
 
-Total: **40,935** lines of code across **110** files in the top 5 languages.
+Total: **41,084** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,145 | 2,663 | 2,681 | 91 |
-| Ruby | 7,452 | 468 | 866 | 11 |
-| Bash | 1,495 | 149 | 153 | 5 |
+| Go | 29,262 | 2,676 | 2,687 | 91 |
+| Ruby | 7,464 | 469 | 867 | 11 |
+| Bash | 1,514 | 153 | 155 | 5 |
 | VimScript | 1,235 | 49 | 47 | 1 |
 | Zsh | 480 | 146 | 54 | 2 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.75.0` (2026-11-07)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-09
 - **Assets in release**: 28
 
 ## Popularity
 
-- **Stars**: 84,975 · **Forks**: 3,441 · **Open issues**: 3,255 · **Contributors**: 329
+- **Stars**: 85,001 · **Forks**: 3,445 · **Open issues**: 3,255 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 707 · **Open PRs**: 61 · **Closed issues**: 2974 · **Open issues**: 281 · **Commits**: 3780
+- **Releases**: 87 · **Merged PRs**: 707 · **Open PRs**: 61 · **Closed issues**: 2974 · **Open issues**: 281 · **Commits**: 3789
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 2 | 1 | 10 | 10 | 9 |
-| last60d | 2026-10-09 | 2 | 7 | 1 | 20 | 11 | 25 |
-| 90d | 2026-09-09 | 3 | 11 | 1 | 22 | 15 | 35 |
-| last180d | 2026-06-11 | 7 | 40 | 1 | 61 | 29 | 127 |
-| 360d | 2025-12-13 | 13 | 79 | 5 | 117 | 55 | 329 |
-| last720d | 2024-12-18 | 32 | 173 | 13 | 339 | 99 | 768 |
+| 30d | 2026-11-09 | 0 | 2 | 1 | 9 | 10 | 18 |
+| last60d | 2026-10-10 | 2 | 6 | 1 | 20 | 11 | 34 |
+| 90d | 2026-09-10 | 3 | 10 | 1 | 22 | 15 | 44 |
+| last180d | 2026-06-12 | 7 | 40 | 1 | 59 | 28 | 136 |
+| 360d | 2025-12-14 | 13 | 79 | 5 | 117 | 55 | 338 |
+| last720d | 2024-12-19 | 32 | 171 | 13 | 339 | 99 | 777 |
 
 ## Release assets
 
@@ -98,25 +98,6 @@ Lowest-scoring checks:
 | [fzf_0.75.0_riscv64.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_riscv64.deb) | 2.1 MiB | `runtime/deb/riscv64` |
 | [fzf_0.75.0_s390x.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_s390x.deb) | 2.1 MiB | `runtime/deb/s390x` |
 
-## Distribution status
-
-Reported by **238** distros on [repology.org](https://repology.org/project/fzf). **66** are ✅ on the latest upstream release, **124** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.74.5` | ⚠️ outdated |
-| Debian 14 | `0.74.5` | ⚠️ outdated |
-| Debian 13 | `0.60.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.67.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.44.1` | ⚠️ outdated |
-| Arch | `0.75.0` | ✅ latest |
-| Homebrew | `0.75.0` | ✅ latest |
-| Fedora rawhide | `0.75.0` | ✅ latest |
-| Nix unstable | `0.75.0` | ✅ latest |
-| Void | `0.75.0` | ✅ latest |
-| Alpine edge | `0.75.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.75.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fzf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +107,4 @@ Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:09:03Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:38:45Z._

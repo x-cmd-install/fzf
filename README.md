@@ -14,12 +14,12 @@ x install fzf
 
 ## Code insight
 
-Total: **41,914** lines of code across **111** files in the top 5 languages.
+Total: **42,280** lines of code across **111** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,932 | 2,762 | 2,718 | 92 |
-| Ruby | 7,558 | 474 | 878 | 11 |
+| Go | 30,225 | 2,798 | 2,747 | 92 |
+| Ruby | 7,622 | 475 | 886 | 11 |
 | Bash | 1,516 | 153 | 155 | 5 |
 | VimScript | 1,235 | 49 | 47 | 1 |
 | Zsh | 480 | 146 | 54 | 2 |
@@ -42,61 +42,61 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.75.0` (2026-11-07)
-- **Last commit**: 2026-12-13
+- **Latest**: `v0.76.0` (2026-12-14)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 28
 
 ## Popularity
 
-- **Stars**: 84,958 · **Forks**: 3,380 · **Open issues**: 3,257 · **Contributors**: 329
+- **Stars**: 84,981 · **Forks**: 3,383 · **Open issues**: 3,258 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 709 · **Open PRs**: 62 · **Closed issues**: 2982 · **Open issues**: 275 · **Commits**: 3800
+- **Releases**: 88 · **Merged PRs**: 710 · **Open PRs**: 62 · **Closed issues**: 2985 · **Open issues**: 273 · **Commits**: 3805
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 2 | 16 | 4 | 26 |
-| last60d | 2026-10-14 | 1 | 6 | 2 | 26 | 5 | 39 |
-| 90d | 2026-09-14 | 2 | 11 | 2 | 29 | 9 | 52 |
-| last180d | 2026-06-16 | 7 | 41 | 2 | 63 | 19 | 147 |
-| 360d | 2025-12-18 | 13 | 79 | 6 | 124 | 47 | 342 |
-| last720d | 2024-12-23 | 32 | 171 | 13 | 347 | 93 | 781 |
+| 30d | 2026-11-14 | 1 | 4 | 2 | 18 | 3 | 31 |
+| last60d | 2026-10-15 | 2 | 7 | 2 | 28 | 4 | 44 |
+| 90d | 2026-09-15 | 3 | 12 | 2 | 31 | 8 | 57 |
+| last180d | 2026-06-17 | 8 | 42 | 2 | 65 | 18 | 152 |
+| 360d | 2025-12-19 | 14 | 79 | 6 | 126 | 46 | 347 |
+| last720d | 2024-12-24 | 33 | 172 | 13 | 349 | 92 | 786 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [fzf-0.75.0-android_arm64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-android_arm64.tar.gz) | 2.1 MiB | `native/linux/arm64` |
-| [fzf-0.75.0-darwin_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_amd64.tar.gz) | 2.3 MiB | `native/darwin/x64` |
-| [fzf-0.75.0-darwin_arm64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz) | 2.1 MiB | `native/darwin/arm64` |
-| [fzf-0.75.0-freebsd_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-freebsd_amd64.tar.gz) | 2.2 MiB | `native/linux/x64` |
-| [fzf-0.75.0-linux_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz) | 2.2 MiB | `native/linux/x64` |
-| [fzf-0.75.0-linux_arm64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_arm64.tar.gz) | 2.0 MiB | `native/linux/arm64` |
-| [fzf-0.75.0-linux_armv5.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_armv5.tar.gz) | 2.1 MiB | `native/linux/arm` |
-| [fzf-0.75.0-linux_armv6.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_armv6.tar.gz) | 2.1 MiB | `native/linux/arm` |
-| [fzf-0.75.0-linux_armv7.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_armv7.tar.gz) | 2.1 MiB | `native/linux/arm` |
-| [fzf-0.75.0-linux_loong64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_loong64.tar.gz) | 2.1 MiB | `native/unknown` |
-| [fzf-0.75.0-linux_ppc64le.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_ppc64le.tar.gz) | 2.0 MiB | `native/unknown` |
-| [fzf-0.75.0-linux_riscv64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_riscv64.tar.gz) | 2.1 MiB | `native/linux/riscv64` |
-| [fzf-0.75.0-linux_s390x.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_s390x.tar.gz) | 2.1 MiB | `native/unknown` |
-| [fzf-0.75.0-openbsd_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-openbsd_amd64.tar.gz) | 2.2 MiB | `native/linux/x64` |
-| [fzf-0.75.0-windows_amd64.msi](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.msi) | 2.0 MiB | `native/win/x64` |
-| [fzf-0.75.0-windows_amd64.zip](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.zip) | 2.4 MiB | `native/win/x64` |
-| [fzf-0.75.0-windows_arm64.msi](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_arm64.msi) | 1.8 MiB | `native/win/arm64` |
-| [fzf-0.75.0-windows_arm64.zip](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_arm64.zip) | 2.2 MiB | `native/win/arm64` |
-| [fzf_0.75.0_amd64.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_amd64.deb) | 2.2 MiB | `runtime/deb/amd64` |
-| [fzf_0.75.0_arm64.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_arm64.deb) | 2.0 MiB | `runtime/deb/arm64` |
-| [fzf_0.75.0_armv5.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_armv5.deb) | 2.1 MiB | `other` |
-| [fzf_0.75.0_armv6.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_armv6.deb) | 2.1 MiB | `other` |
-| [fzf_0.75.0_armv7.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_armv7.deb) | 2.1 MiB | `other` |
-| [fzf_0.75.0_checksums.txt](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_checksums.txt) | 2.5 KiB | `other` |
-| [fzf_0.75.0_loong64.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_loong64.deb) | 2.1 MiB | `other` |
-| [fzf_0.75.0_ppc64le.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_ppc64le.deb) | 2.0 MiB | `other` |
-| [fzf_0.75.0_riscv64.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_riscv64.deb) | 2.1 MiB | `runtime/deb/riscv64` |
-| [fzf_0.75.0_s390x.deb](https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_s390x.deb) | 2.1 MiB | `runtime/deb/s390x` |
+| [fzf-0.76.0-android_arm64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-android_arm64.tar.gz) | 2.2 MiB | `native/linux/arm64` |
+| [fzf-0.76.0-darwin_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz) | 2.3 MiB | `native/darwin/x64` |
+| [fzf-0.76.0-darwin_arm64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz) | 2.1 MiB | `native/darwin/arm64` |
+| [fzf-0.76.0-freebsd_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-freebsd_amd64.tar.gz) | 2.2 MiB | `native/linux/x64` |
+| [fzf-0.76.0-linux_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz) | 2.3 MiB | `native/linux/x64` |
+| [fzf-0.76.0-linux_arm64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz) | 2.1 MiB | `native/linux/arm64` |
+| [fzf-0.76.0-linux_armv5.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_armv5.tar.gz) | 2.1 MiB | `native/linux/arm` |
+| [fzf-0.76.0-linux_armv6.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_armv6.tar.gz) | 2.1 MiB | `native/linux/arm` |
+| [fzf-0.76.0-linux_armv7.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_armv7.tar.gz) | 2.1 MiB | `native/linux/arm` |
+| [fzf-0.76.0-linux_loong64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_loong64.tar.gz) | 2.2 MiB | `native/unknown` |
+| [fzf-0.76.0-linux_ppc64le.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_ppc64le.tar.gz) | 2.1 MiB | `native/unknown` |
+| [fzf-0.76.0-linux_riscv64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_riscv64.tar.gz) | 2.1 MiB | `native/linux/riscv64` |
+| [fzf-0.76.0-linux_s390x.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_s390x.tar.gz) | 2.2 MiB | `native/unknown` |
+| [fzf-0.76.0-openbsd_amd64.tar.gz](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-openbsd_amd64.tar.gz) | 2.2 MiB | `native/linux/x64` |
+| [fzf-0.76.0-windows_amd64.msi](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.msi) | 2.1 MiB | `native/win/x64` |
+| [fzf-0.76.0-windows_amd64.zip](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip) | 2.5 MiB | `native/win/x64` |
+| [fzf-0.76.0-windows_arm64.msi](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_arm64.msi) | 1.9 MiB | `native/win/arm64` |
+| [fzf-0.76.0-windows_arm64.zip](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_arm64.zip) | 2.3 MiB | `native/win/arm64` |
+| [fzf_0.76.0_amd64.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_amd64.deb) | 2.3 MiB | `runtime/deb/amd64` |
+| [fzf_0.76.0_arm64.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_arm64.deb) | 2.1 MiB | `runtime/deb/arm64` |
+| [fzf_0.76.0_armv5.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_armv5.deb) | 2.2 MiB | `other` |
+| [fzf_0.76.0_armv6.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_armv6.deb) | 2.2 MiB | `other` |
+| [fzf_0.76.0_armv7.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_armv7.deb) | 2.2 MiB | `other` |
+| [fzf_0.76.0_checksums.txt](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_checksums.txt) | 2.5 KiB | `other` |
+| [fzf_0.76.0_loong64.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_loong64.deb) | 2.2 MiB | `other` |
+| [fzf_0.76.0_ppc64le.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_ppc64le.deb) | 2.1 MiB | `other` |
+| [fzf_0.76.0_riscv64.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_riscv64.deb) | 2.2 MiB | `runtime/deb/riscv64` |
+| [fzf_0.76.0_s390x.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_s390x.deb) | 2.2 MiB | `runtime/deb/s390x` |
 
 ## Improve this data
 
@@ -107,4 +107,4 @@ Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:17:15Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:00:41Z._

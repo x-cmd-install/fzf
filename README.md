@@ -14,11 +14,11 @@ x install fzf
 
 ## Code insight
 
-Total: **42,280** lines of code across **111** files in the top 5 languages.
+Total: **43,602** lines of code across **111** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 30,225 | 2,798 | 2,747 | 92 |
+| Go | 31,547 | 2,143 | 2,194 | 92 |
 | Ruby | 7,622 | 475 | 886 | 11 |
 | Bash | 1,516 | 153 | 155 | 5 |
 | VimScript | 1,235 | 49 | 47 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.76.0` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 28
 
 ## Popularity
 
-- **Stars**: 84,902 · **Forks**: 3,383 · **Open issues**: 3,259 · **Contributors**: 329
+- **Stars**: 84,915 · **Forks**: 3,387 · **Open issues**: 3,260 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 710 · **Open PRs**: 62 · **Closed issues**: 2986 · **Open issues**: 273 · **Commits**: 3805
+- **Releases**: 88 · **Merged PRs**: 710 · **Open PRs**: 62 · **Closed issues**: 2987 · **Open issues**: 273 · **Commits**: 3807
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 4 | 2 | 18 | 4 | 31 |
-| last60d | 2026-10-16 | 2 | 7 | 2 | 28 | 5 | 44 |
-| 90d | 2026-09-16 | 3 | 12 | 2 | 31 | 9 | 57 |
-| last180d | 2026-06-18 | 8 | 42 | 2 | 64 | 19 | 152 |
-| 360d | 2025-12-20 | 14 | 79 | 6 | 126 | 47 | 347 |
-| last720d | 2024-12-25 | 33 | 171 | 13 | 349 | 93 | 786 |
+| 30d | 2026-11-16 | 1 | 4 | 2 | 18 | 4 | 33 |
+| last60d | 2026-10-17 | 2 | 7 | 2 | 28 | 5 | 46 |
+| 90d | 2026-09-17 | 3 | 12 | 2 | 32 | 8 | 59 |
+| last180d | 2026-06-19 | 8 | 42 | 2 | 65 | 19 | 154 |
+| 360d | 2025-12-21 | 14 | 79 | 6 | 127 | 47 | 349 |
+| last720d | 2024-12-26 | 33 | 170 | 13 | 350 | 92 | 788 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:22:00Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:58:44Z._

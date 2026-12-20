@@ -14,12 +14,12 @@ x install fzf
 
 ## Code insight
 
-Total: **43,828** lines of code across **111** files in the top 5 languages.
+Total: **43,866** lines of code across **111** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 31,634 | 2,144 | 2,195 | 92 |
-| Ruby | 7,739 | 479 | 897 | 11 |
+| Go | 31,661 | 2,145 | 2,195 | 92 |
+| Ruby | 7,750 | 479 | 898 | 11 |
 | Bash | 1,516 | 153 | 155 | 5 |
 | VimScript | 1,257 | 34 | 48 | 1 |
 | Zsh | 480 | 146 | 54 | 2 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 84,949 · **Forks**: 3,179 · **Open issues**: 3,266 · **Contributors**: 330
+- **Stars**: 84,976 · **Forks**: 3,180 · **Open issues**: 3,266 · **Contributors**: 330
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 711 · **Open PRs**: 62 · **Closed issues**: 2994 · **Open issues**: 272 · **Commits**: 3818
+- **Releases**: 88 · **Merged PRs**: 711 · **Open PRs**: 63 · **Closed issues**: 2994 · **Open issues**: 272 · **Commits**: 3819
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 5 | 2 | 21 | 3 | 44 |
-| last60d | 2026-10-20 | 2 | 7 | 2 | 32 | 4 | 57 |
-| 90d | 2026-09-20 | 3 | 13 | 2 | 39 | 6 | 70 |
-| last180d | 2026-06-22 | 8 | 40 | 2 | 70 | 18 | 165 |
-| 360d | 2025-12-24 | 14 | 79 | 6 | 134 | 46 | 360 |
-| last720d | 2024-12-29 | 33 | 171 | 13 | 354 | 91 | 798 |
+| 30d | 2026-11-20 | 1 | 5 | 3 | 21 | 2 | 45 |
+| last60d | 2026-10-21 | 2 | 7 | 3 | 32 | 4 | 58 |
+| 90d | 2026-09-21 | 3 | 13 | 3 | 39 | 6 | 71 |
+| last180d | 2026-06-23 | 8 | 40 | 3 | 70 | 18 | 166 |
+| 360d | 2025-12-25 | 14 | 79 | 7 | 134 | 46 | 361 |
+| last720d | 2024-12-30 | 33 | 171 | 14 | 352 | 90 | 798 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:59:00Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:49Z._

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2256033,
       "digest": "sha256:d2fcc23f1a6c250ef3569fadbe4eb035527c7445d19ea7ed46a64a7b4f751414",
-      "download_count": 128,
+      "download_count": 154,
       "created_at": "2026-12-14T13:03:58Z",
       "updated_at": "2026-12-14T13:03:58Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-android_arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2441885,
       "digest": "sha256:bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba",
-      "download_count": 951,
+      "download_count": 1141,
       "created_at": "2026-12-14T13:04:00Z",
       "updated_at": "2026-12-14T13:04:01Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2234564,
       "digest": "sha256:f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a",
-      "download_count": 4661,
+      "download_count": 5403,
       "created_at": "2026-12-14T13:04:01Z",
       "updated_at": "2026-12-14T13:04:02Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2342193,
       "digest": "sha256:ba9cbe508a16103b9e5c6f6b5f4be9d615099ca7acc2b5b40f44cefa97a310a0",
-      "download_count": 56,
+      "download_count": 65,
       "created_at": "2026-12-14T13:03:59Z",
       "updated_at": "2026-12-14T13:03:59Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-freebsd_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2375954,
       "digest": "sha256:7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5",
-      "download_count": 43496,
+      "download_count": 50044,
       "created_at": "2026-12-14T13:04:01Z",
       "updated_at": "2026-12-14T13:04:02Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2162638,
       "digest": "sha256:1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4",
-      "download_count": 5558,
+      "download_count": 6384,
       "created_at": "2026-12-14T13:03:58Z",
       "updated_at": "2026-12-14T13:03:59Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2244322,
       "digest": "sha256:af1cf1751b8135ed6d8f3483300135da55f5401d99b12d8cf290ffdba91540c5",
-      "download_count": 54,
+      "download_count": 61,
       "created_at": "2026-12-14T13:03:56Z",
       "updated_at": "2026-12-14T13:03:57Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_armv5.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2235893,
       "digest": "sha256:d2fa39bccf44ba66613c6775b66b360e5ec77198981cbec1271fb37693b3c52e",
-      "download_count": 87,
+      "download_count": 97,
       "created_at": "2026-12-14T13:03:56Z",
       "updated_at": "2026-12-14T13:03:57Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_armv6.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2229489,
       "digest": "sha256:1f9272203fe52486c8b4a5463af219ac16c933a2f39003198c10657f5c610e7b",
-      "download_count": 93,
+      "download_count": 102,
       "created_at": "2026-12-14T13:03:57Z",
       "updated_at": "2026-12-14T13:03:58Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_armv7.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2272357,
       "digest": "sha256:25621f20021ba01e1b0c20c4d01f8299f60c9229e6dee0b66799ba813c1430f6",
-      "download_count": 59,
+      "download_count": 66,
       "created_at": "2026-12-14T13:04:01Z",
       "updated_at": "2026-12-14T13:04:01Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_loong64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2191482,
       "digest": "sha256:8b3e8884a14c0e658e239d609e3e41979115b3aa4a19bbaf6ef0420c5f07ce4f",
-      "download_count": 47,
+      "download_count": 54,
       "created_at": "2026-12-14T13:04:00Z",
       "updated_at": "2026-12-14T13:04:01Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_ppc64le.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 2231950,
       "digest": "sha256:4e6c0c7c77645bd0657914f0b5f77b39336a293174207fdf432bb8d1443d69c1",
-      "download_count": 59,
+      "download_count": 66,
       "created_at": "2026-12-14T13:03:57Z",
       "updated_at": "2026-12-14T13:03:58Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_riscv64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2279457,
       "digest": "sha256:995ec05b9d7d03dfa6771c9cab79d267b045c54210de059eff8344f23c9a3d1c",
-      "download_count": 46,
+      "download_count": 52,
       "created_at": "2026-12-14T13:03:56Z",
       "updated_at": "2026-12-14T13:03:57Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_s390x.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2340406,
       "digest": "sha256:721c71cdc864879df98693b659d833f2f2380241b0a723cc0dc70f9865386d56",
-      "download_count": 43,
+      "download_count": 49,
       "created_at": "2026-12-14T13:03:59Z",
       "updated_at": "2026-12-14T13:04:00Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-openbsd_amd64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 2183168,
       "digest": "sha256:abe9f91e541e2b46683bdaf8528e845c23f230a5a16971fa89242999d9290e54",
-      "download_count": 6986,
+      "download_count": 7779,
       "created_at": "2026-12-14T13:05:06Z",
       "updated_at": "2026-12-14T13:05:06Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.msi"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2620738,
       "digest": "sha256:5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42",
-      "download_count": 16870,
+      "download_count": 18778,
       "created_at": "2026-12-14T13:03:58Z",
       "updated_at": "2026-12-14T13:03:59Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1974272,
       "digest": "sha256:77bfffc75b707b72683aece6797e73d19f4759f513e6c7984edf8515301472e1",
-      "download_count": 312,
+      "download_count": 342,
       "created_at": "2026-12-14T13:05:06Z",
       "updated_at": "2026-12-14T13:05:06Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_arm64.msi"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2369820,
       "digest": "sha256:5d72b6b1678d49466dc694ac4f6937bdbf92abbcb6dbc7671c2c93d9ec912ca6",
-      "download_count": 514,
+      "download_count": 595,
       "created_at": "2026-12-14T13:04:00Z",
       "updated_at": "2026-12-14T13:04:00Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_arm64.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2405150,
       "digest": "sha256:9b6b395ba4ac7d71ef75542a79865006bbb3f041ae5ae6858917218ed9e15f07",
-      "download_count": 301,
+      "download_count": 321,
       "created_at": "2026-12-14T13:04:02Z",
       "updated_at": "2026-12-14T13:04:03Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_amd64.deb"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 2192734,
       "digest": "sha256:7da341162304bd4e7f871f5fbfed16cc68bf35e33d3f395481b6993066b1f4de",
-      "download_count": 134,
+      "download_count": 143,
       "created_at": "2026-12-14T13:04:04Z",
       "updated_at": "2026-12-14T13:04:05Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_arm64.deb"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 2272812,
       "digest": "sha256:e220730688e9e7c1bbe5a4a8fc368c6b827d953cb03abdb5856f9dbd6aaea91d",
-      "download_count": 70,
+      "download_count": 78,
       "created_at": "2026-12-14T13:04:02Z",
       "updated_at": "2026-12-14T13:04:03Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_armv5.deb"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 2264660,
       "digest": "sha256:8622ec1c0ced250e4d0ec7e7c4c9c104326527bd22612988ff2343822d624607",
-      "download_count": 73,
+      "download_count": 80,
       "created_at": "2026-12-14T13:04:02Z",
       "updated_at": "2026-12-14T13:04:02Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_armv6.deb"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 2257830,
       "digest": "sha256:8b4f688d0278e069e0404a9edc06c4108c67b49392a9bb731a2680c125570fbb",
-      "download_count": 72,
+      "download_count": 79,
       "created_at": "2026-12-14T13:04:03Z",
       "updated_at": "2026-12-14T13:04:04Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_armv7.deb"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 2527,
       "digest": "sha256:8e3355de037e88e27f1fbeeff3ef005444ee4e3680d8e1190d3a1151d2198568",
-      "download_count": 1594,
+      "download_count": 1897,
       "created_at": "2026-12-14T13:05:06Z",
       "updated_at": "2026-12-14T13:05:07Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_checksums.txt"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2300542,
       "digest": "sha256:1150ba62584db18e178bd7638e29fe38a9219288e1019d03c89bc8dc3505d396",
-      "download_count": 72,
+      "download_count": 79,
       "created_at": "2026-12-14T13:04:04Z",
       "updated_at": "2026-12-14T13:04:05Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_loong64.deb"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 2219296,
       "digest": "sha256:0f8d7085af11583bf36ac19cdf87b5c71010d85be4a4721f7654046f732336ff",
-      "download_count": 78,
+      "download_count": 85,
       "created_at": "2026-12-14T13:04:04Z",
       "updated_at": "2026-12-14T13:04:05Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_ppc64le.deb"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 2259738,
       "digest": "sha256:d89eecc249d9284385090f69cca3899bd5bbfbf69310e4e9736e41446dab945f",
-      "download_count": 68,
+      "download_count": 75,
       "created_at": "2026-12-14T13:04:03Z",
       "updated_at": "2026-12-14T13:04:04Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_riscv64.deb"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 2308574,
       "digest": "sha256:b5c9228b484989c96e615115e313041c929a8611c3f65447033c453a68d8fb4d",
-      "download_count": 76,
+      "download_count": 83,
       "created_at": "2026-12-14T13:04:03Z",
       "updated_at": "2026-12-14T13:04:03Z",
       "browser_download_url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_s390x.deb"

@@ -48,22 +48,22 @@ x install fzf
 
 ## 流行度
 
-- **Star**: 85,024 · **Fork**: 3,132 · **开放 issue**: 3,267 · **贡献者**: 329
+- **Star**: 85,056 · **Fork**: 3,133 · **开放 issue**: 3,267 · **贡献者**: 328
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 711 · **开放 PR**: 63 · **已关闭 issue**: 2994 · **开放 issue**: 273 · **提交数**: 3819
+- **发布数**: 88 · **已合并 PR**: 711 · **开放 PR**: 63 · **已关闭 issue**: 2993 · **开放 issue**: 274 · **提交数**: 3819
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 5 | 3 | 19 | 3 | 36 |
-| last60d | 2026-10-23 | 2 | 7 | 3 | 31 | 5 | 53 |
-| 90d | 2026-09-23 | 3 | 13 | 3 | 39 | 6 | 71 |
-| last180d | 2026-06-25 | 8 | 40 | 3 | 70 | 19 | 161 |
-| 360d | 2025-12-27 | 14 | 79 | 7 | 134 | 47 | 360 |
-| last720d | 2025-01-01 | 33 | 171 | 14 | 352 | 91 | 796 |
+| 30d | 2026-11-23 | 1 | 4 | 3 | 16 | 4 | 36 |
+| last60d | 2026-10-24 | 2 | 7 | 3 | 29 | 6 | 53 |
+| 90d | 2026-09-24 | 3 | 13 | 3 | 38 | 7 | 71 |
+| last180d | 2026-06-26 | 8 | 40 | 3 | 68 | 20 | 161 |
+| 360d | 2025-12-28 | 14 | 79 | 7 | 133 | 48 | 360 |
+| last720d | 2025-01-02 | 33 | 171 | 14 | 350 | 92 | 796 |
 
 ## Release 资产
 
@@ -98,6 +98,25 @@ x install fzf
 | [fzf_0.76.0_riscv64.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_riscv64.deb) | 2.2 MiB | `runtime/deb/riscv64` |
 | [fzf_0.76.0_s390x.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_s390x.deb) | 2.2 MiB | `runtime/deb/s390x` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/fzf) 上共有 **238** 个发行版报告此项目。**45** 个 ✅ 已是最新上游版本，**143** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.74.5` | ⚠️ outdated |
+| Debian 14 | `0.74.5` | ⚠️ outdated |
+| Debian 13 | `0.60.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.67.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.44.1` | ⚠️ outdated |
+| Arch | `0.76.0` | ✅ latest |
+| Homebrew | `0.76.0` | ✅ latest |
+| Fedora rawhide | `0.76.0` | ✅ latest |
+| Nix unstable | `0.76.0` | ✅ latest |
+| Void | `0.76.0` | ✅ latest |
+| Alpine edge | `0.76.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.75.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 fzf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `fzf` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -107,4 +126,4 @@ fzf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:23:17Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:32:13Z._

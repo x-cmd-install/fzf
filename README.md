@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 85,056 · **Forks**: 3,133 · **Open issues**: 3,267 · **Contributors**: 328
+- **Stars**: 84,971 · **Forks**: 3,111 · **Open issues**: 3,267 · **Contributors**: 328
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 4 | 3 | 16 | 4 | 36 |
-| last60d | 2026-10-24 | 2 | 7 | 3 | 29 | 6 | 53 |
-| 90d | 2026-09-24 | 3 | 13 | 3 | 38 | 7 | 71 |
-| last180d | 2026-06-26 | 8 | 40 | 3 | 68 | 20 | 161 |
-| 360d | 2025-12-28 | 14 | 79 | 7 | 133 | 48 | 360 |
-| last720d | 2025-01-02 | 33 | 171 | 14 | 350 | 92 | 796 |
+| 30d | 2026-11-24 | 1 | 4 | 3 | 11 | 4 | 36 |
+| last60d | 2026-10-25 | 2 | 7 | 3 | 29 | 6 | 53 |
+| 90d | 2026-09-25 | 3 | 13 | 3 | 38 | 7 | 71 |
+| last180d | 2026-06-27 | 8 | 40 | 3 | 68 | 20 | 161 |
+| 360d | 2025-12-29 | 14 | 79 | 7 | 133 | 48 | 360 |
+| last720d | 2025-01-03 | 33 | 170 | 14 | 349 | 92 | 792 |
 
 ## Release assets
 
@@ -98,25 +98,6 @@ Lowest-scoring checks:
 | [fzf_0.76.0_riscv64.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_riscv64.deb) | 2.2 MiB | `runtime/deb/riscv64` |
 | [fzf_0.76.0_s390x.deb](https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf_0.76.0_s390x.deb) | 2.2 MiB | `runtime/deb/s390x` |
 
-## Distribution status
-
-Reported by **238** distros on [repology.org](https://repology.org/project/fzf). **45** are ✅ on the latest upstream release, **143** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.74.5` | ⚠️ outdated |
-| Debian 14 | `0.74.5` | ⚠️ outdated |
-| Debian 13 | `0.60.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.67.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.44.1` | ⚠️ outdated |
-| Arch | `0.76.0` | ✅ latest |
-| Homebrew | `0.76.0` | ✅ latest |
-| Fedora rawhide | `0.76.0` | ✅ latest |
-| Nix unstable | `0.76.0` | ✅ latest |
-| Void | `0.76.0` | ✅ latest |
-| Alpine edge | `0.76.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.75.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fzf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +107,4 @@ Install metadata for fzf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:32:13Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:34:23Z._

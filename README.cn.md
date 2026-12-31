@@ -30,7 +30,7 @@ x install fzf
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/25 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,22 +48,22 @@ x install fzf
 
 ## 流行度
 
-- **Star**: 85,125 · **Fork**: 3,130 · **开放 issue**: 3,274 · **贡献者**: 329
+- **Star**: 85,139 · **Fork**: 3,134 · **开放 issue**: 3,275 · **贡献者**: 329
 
 ## 累计统计
 
-- **发布数**: 89 · **已合并 PR**: 712 · **开放 PR**: 62 · **已关闭 issue**: 3003 · **开放 issue**: 271 · **提交数**: 3874
+- **发布数**: 89 · **已合并 PR**: 712 · **开放 PR**: 62 · **已关闭 issue**: 3003 · **开放 issue**: 272 · **提交数**: 3874
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 5 | 2 | 15 | 5 | 89 |
-| last60d | 2026-10-31 | 3 | 7 | 2 | 34 | 6 | 105 |
-| 90d | 2026-10-01 | 4 | 13 | 2 | 45 | 7 | 126 |
-| last180d | 2026-07-03 | 9 | 41 | 2 | 73 | 19 | 205 |
-| 360d | 2026-01-04 | 15 | 79 | 5 | 140 | 46 | 413 |
-| last720d | 2025-01-09 | 34 | 166 | 13 | 353 | 89 | 827 |
+| 30d | 2026-12-01 | 2 | 5 | 2 | 15 | 6 | 89 |
+| last60d | 2026-11-01 | 3 | 7 | 2 | 33 | 7 | 105 |
+| 90d | 2026-10-02 | 4 | 13 | 2 | 45 | 8 | 126 |
+| last180d | 2026-07-04 | 9 | 41 | 2 | 73 | 19 | 205 |
+| 360d | 2026-01-05 | 15 | 79 | 5 | 140 | 47 | 413 |
+| last720d | 2025-01-10 | 34 | 166 | 13 | 353 | 90 | 825 |
 
 ## Release 资产
 
@@ -107,4 +107,4 @@ fzf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:00:24Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:05:09Z._
